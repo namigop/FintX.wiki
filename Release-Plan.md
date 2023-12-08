@@ -1,16 +1,16 @@
-# First Release : v0.1 
+# v0.1 - Initial Release
 - Status : Completed
-- Date : Doc 7, 2023
+- Release Date : Dec 7, 2023
 
-## Features 
+### Features 
 
-### GRPC Service Discovery
+#### GRPC Service Discovery
 - Discovery using *.proto file
 - Discovery using server reflection
 - Automatic generation complied client assemblies
 - Generates both synchronous and asynchronous methods
  
-### GRPC Service Method Ad-hoc Testing
+#### GRPC Service Method Ad-hoc Testing
 - Support for Unary
 - Support for Server Streaming
 - Support for Client Streaming
@@ -22,8 +22,20 @@
         - use certificate file (In progress)
         - use from the certificate store
  
-### Others
+#### Others
 - lovely UI :)
 - Remember the history of tested gRPC services
 - Displays the duration of method calls (log window)
 - Plot the response times in a chart
+
+# v0.2 - 
+- Status : In Progress
+- Release Date : Jan 30, 2024
+
+### Target Features 
+
+1. Display the request as json. Allow switching between json and object (treeview) editor
+2. Display the response as json
+3. Edit the json request
+4. Save the request to a file (as json)
+5. Load the request
