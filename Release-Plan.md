@@ -28,7 +28,7 @@
 - Displays the duration of method calls (log window)
 - Plot the response times in a chart
 
-# v0.2 - 
+# v0.2 - In Progress
 - Status : In Progress
 - Release Date : Jan 30, 2024
 
