@@ -28,14 +28,23 @@
 - Displays the duration of method calls (log window)
 - Plot the response times in a chart
 
-# v0.2 - In Progress
-- Status : In Progress
-- Release Date : Jan 30, 2024
-
-### Target Features 
+# v0.2 
+- Status : Done
+- Release Date : Dec 15, 2024
+### Features
 
 1. Display the request as json. Allow switching between json and object (treeview) editor
 2. Display the response as json
 3. Edit the json request
-4. Save the request to a file (as json)
-5. Load the request
+4. (Unary) Save the request to a file (as json)
+5. (Unary) Load the request
+
+# v0.3 
+- Status : In Progress
+- Release Date : Jan 30, 2024
+
+
+### Target Features 
+
+1.  Added support for saving the request for Client Streaming, Duplex and Server streaming
+
