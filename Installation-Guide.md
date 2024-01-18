@@ -21,4 +21,6 @@ or
 * Option 2. open a command line terminal and run `cask .. todo`
 
 # Linux
-//todo
+ 1. Go to the Releases page and download the latest linux release
+ 2. Extract the zip file anywhere in your linux machine
+ 3. Run the FintX executable 
