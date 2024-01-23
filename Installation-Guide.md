@@ -7,7 +7,7 @@
 
 or 
 
-* Option 2. open a command line terminal and run `winget .. todo`
+* Option 2. open a command line terminal and run `winget install FintX`
 
  
 # MacOS
