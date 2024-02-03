@@ -24,3 +24,7 @@ or
  1. Go to the Releases page and download the latest linux release
  2. Extract the zip file anywhere in your linux machine
  3. Run the FintX executable 
+
+> [!NOTE]  
+> You may need to run `chmod +x` on the extracted binaries
+> 
