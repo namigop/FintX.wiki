@@ -39,12 +39,33 @@
 4. (Unary) Save the request to a file (as json)
 5. (Unary) Load the request
 
-# v0.3 
-- Status : In Progress
+# v1.0 
+- Status : Done
 - Release Date : Jan 30, 2024
 
 
 ### Target Features 
 
-1.  Added support for saving the request for Client Streaming, Duplex and Server streaming
 
+1. Added support to import and export of request for Unary/Server/Duplex/Client Streaming methods.
+2. Added support to create requests and save into a file. Request files (*.fxrq) are shown under the method (see above screenshot)
+3. Changes to the folder containing the request files are synced to the app. Users can create, edit, delete request files via the OS (Finder, Windows explorer)
+4. Copy-Paste (Ctrl/Cmd-C, Ctrl/Cmd-V) support for request (*.fxrq) files
+5. Press F2 to rename a request file selected in the explorer tree
+6. Added support to reopen the previous session
+7. Added support for cancelling reading of response stream (for duplex and server streaming)
+8. Display Trailer, Header and Status for async unary calls, client /server/duplex streaming
+9. Blocking unary calls are executed in a background thread to avoid blocking the UI
+10. Auto-save changes made to open tabs
+11.UI Enhancements
+
+# v2.0 
+- Status : In Progress
+- Release Date : Feb 29, 2024
+
+
+### Target Features 
+1. Add support for organizing test data using "projects"
+2. Add support for exporting / importing test data between different FintX installations
+3. Context menu to for the main treeview
+4. Context menu for managing multiple tabs
